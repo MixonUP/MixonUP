@@ -62,11 +62,7 @@
 
 <br><br>
 
-<img src="assets/p_rider.webp" alt="AI Films: more than 100 film projects of every scale, from short tests to multi-shot pieces built in Blender, with storyboards, camera and blocking plans, animatics, Seedance shots and a cinema grade. Still: a winged skeletal rider in the snow." width="100%">
-
-<br><br>
-
-<img src="assets/p_board.webp" alt="From plan to shot, one of the films built in Blender: a top-view camera and blocking plan with a 35 mm camera and the hero path, the character sheet of a muscular ape builder in sunglasses, and eight Blender previs frames of the 12.7-second shot." width="100%">
+<img src="assets/p_films.webp" alt="AI Films: more than 100 film projects of every scale, from short tests to multi-shot pieces built in Blender, with storyboards, camera and blocking plans, animatics, Seedance shots and a cinema grade. Below, from one of the films: a top-view camera and blocking plan with a 35 mm camera and the hero path, the character sheet of a muscular ape builder in sunglasses, and eight Blender previs frames of a 12.7-second shot." width="100%">
 
 <br><br>
 
