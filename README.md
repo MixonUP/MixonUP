@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats_dark.svg">
-  <img src="assets/stats_light.svg" alt="More than 1,000 autonomous AI characters. More than 100,000 lines of code across projects. More than 9,000 automated tests. More than 20,000 generated images." width="100%">
+  <img src="assets/stats_light.svg" alt="More than 1,000 autonomous AI characters. More than 1,000,000 images generated since 2022. More than 10,000 AI videos generated. More than 50 AI projects, including dozens of commercial ones. More than 100 film projects of every scale. More than 100,000 lines of code across projects." width="100%">
 </picture>
 
 <br><br>
@@ -52,7 +52,7 @@
   <img src="assets/h_ai_light.svg" alt="Number 03. Generative AI. Characters, film, tools." width="100%">
 </picture>
 
-<img src="assets/p_studio.webp" alt="Virtual Studio: a character pipeline from casting card to trained LoRA, checkpoint duels, 400-scene packs and curated finals. More than 1,000 autonomous characters, 20,000 generated images, 1,400 curated finals." width="100%">
+<img src="assets/p_studio.webp" alt="Virtual Studio: a character pipeline from casting card to trained LoRA, checkpoint duels, 400-scene packs and curated finals. More than 1,000 autonomous characters, more than a million images generated since 2022, 1,400 curated finals." width="100%">
 
 <br><br>
 
@@ -63,6 +63,11 @@
 <br><br>
 
 <img src="assets/p_films.webp" alt="AI Films: more than 100 film projects of every scale, from short tests to multi-shot pieces built in Blender, with storyboards, camera and blocking plans, animatics, Seedance shots and a cinema grade. Below, from one of the films: a top-view camera and blocking plan with a 35 mm camera and the hero path, the character sheet of a muscular ape builder in sunglasses, and eight Blender previs frames of a 12.7-second shot." width="100%">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/access_dark.svg">
+  <img src="assets/access_light.svg" alt="Production stack: BytePlus ModelArk. Dreamina Seedance 2.0 and 2.5 and Seedream, with a direct working line to the ModelArk team; endpoint-level Content Filter tuned for mature cinematic scenes, within BytePlus policy." width="100%">
+</picture>
 
 <br><br>
 
