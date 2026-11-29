@@ -1,74 +1,97 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="The five characters of Virtual Studio standing side by side under stage lights" width="100%">
+<img src="assets/hero.webp" alt="Key art from Mixon's work: a Zone Operations commander leading an assault, a winged skeletal rider from a short-film test, Duty fighters at a railway station, the Virtual Studio cast, and a fantasy landscape of creative tools" width="100%">
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark_dark.svg">
-  <img src="assets/wordmark_light.svg" alt="Virtual Studio. A house of more than 1,000 autonomous AI characters: casting, identity, production, motion, publishing." width="100%">
+  <img src="assets/wordmark_light.svg" alt="Mixon. Game developer, modder, generative AI. Worlds, mods, characters, film, tools." width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/manifesto_dark.svg">
-  <img src="assets/manifesto_light.svg" alt="I build AI characters end to end: a face that holds from frame to frame, a story worth following, and the software that brings them to the world." width="100%">
-</picture>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h_cast_dark.svg">
-  <img src="assets/h_cast_light.svg" alt="Number 01. The Cast. Five faces from a cast of more than 1,000, live portraits." width="100%">
-</picture>
-
-<img src="assets/elena.webp" alt="Nº 01 Elena, flight attendant: travel and lifestyle. At sunset on the airport tarmac." width="31%">&nbsp;&nbsp;<img src="assets/brigitte.webp" alt="Nº 02 Brigitte, Parisian elegance: food and culture. Espresso in a Paris cafe at night." width="31%">&nbsp;&nbsp;<img src="assets/zuri.webp" alt="Nº 03 Zuri, painter: art and studio life. In her paint-splattered studio." width="31%">
-<br><br>
-<img src="assets/raven.webp" alt="Nº 04 Raven, alt style: music and night city. On a rainy neon rooftop." width="31%">&nbsp;&nbsp;<img src="assets/irina.webp" alt="Nº 05 Irina, executive assistant: career and style. In a glass office above the city." width="31%">
-
-<sub><i>Every character has a written bible, a trained identity model, a scenario library and a voice.</i></sub>
-
-<br><br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h_pipeline_dark.svg">
-  <img src="assets/h_pipeline_light.svg" alt="Number 02. The Pipeline. From casting to camera in six stages." width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline_dark.svg">
-  <img src="assets/pipeline_light.svg" alt="01 Casting: face, backstory and voice fixed in a character bible. 02 Identity: a LoRA per character, checkpoints judged side by side. 03 Production: up to 400 scenes per character, each with a story beat. 04 Review: a person approves every set and the rules are checked automatically. 05 Motion: chosen stills become living video with a voice of their own. 06 Publishing: a delivery queue with retries, an audit trail and platform rules." width="100%">
-</picture>
-
-<br><br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/h_house_dark.svg">
-  <img src="assets/h_house_light.svg" alt="Number 03. The House. InfluencerOS, private, in production." width="100%">
+  <img src="assets/manifesto_light.svg" alt="I build worlds you can play, mods that change the game you love, and AI that gives characters a face, a voice and a story of their own." width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats_dark.svg">
-  <img src="assets/stats_light.svg" alt="More than 1,000 autonomous characters. 400 scenes per character. More than 60,000 lines of production code. More than 8,500 automated tests." width="100%">
+  <img src="assets/stats_light.svg" alt="More than 1,000 autonomous AI characters. More than 100,000 lines of code across projects. More than 9,000 automated tests. More than 20,000 generated images." width="100%">
 </picture>
 
-<p>
-<b>InfluencerOS</b> is the operating system behind more than a thousand autonomous characters:<br>character bibles, a media library, content plans,
- per-platform versions with human approval,<br>a delivery queue that never posts twice,
- and a content policy that stops unsafe combinations before they leave the building.
-</p>
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h_games_dark.svg">
+  <img src="assets/h_games_light.svg" alt="Number 01. Games. Worlds you can play." width="100%">
+</picture>
+
+<a href="https://github.com/MixonUP/world-genesis"><img src="assets/p_world.webp" alt="World Genesis, a Unity god-sandbox: four peoples farm, build, trade by sea, crown rulers and go to war. 28,473 lines of C#, 466 automated tests, 13 animal species." width="100%"></a>
+
+<br><br>
+
+<img src="assets/p_aiwaifu.webp" alt="AIWAIFU key art: Karla, a blonde noir AI companion in a black trench coat on a rainy balcony above a crime scene, with a voice-chat interface. The game runs a local 27B language model, speech recognition and voice synthesis on one GPU." width="100%">
+
+<br><br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h_mods_dark.svg">
+  <img src="assets/h_mods_light.svg" alt="Number 02. Mods. S.T.A.L.K.E.R. GAMMA and Space Engineers 2." width="100%">
+</picture>
+
+<a href="https://github.com/MixonUP/mixon-gamma-mods"><img src="assets/p_gamma.webp" alt="Mixon GAMMA Mods for S.T.A.L.K.E.R. Anomaly: Zone Operations faction wars with captured bases, companion training, backpack upgrades, zombie raids and fixes for other mods. 13,263 lines of Lua, 5 original mods, 76 voiced radio clips." width="100%"></a>
+
+<br><br>
+
+<img src="assets/p_se2.webp" alt="Space Engineers 2 plugins: an NPC companion, one-key rover recovery and an MCP bridge for an AI assistant. 2,750 lines of C# and JavaScript." width="100%">
+
+<br><br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h_ai_dark.svg">
+  <img src="assets/h_ai_light.svg" alt="Number 03. Generative AI. Characters, film, agent skills." width="100%">
+</picture>
+
+<img src="assets/p_studio.webp" alt="Virtual Studio: a character pipeline from casting card to trained LoRA, checkpoint duels, 400-scene packs and curated finals. More than 1,000 autonomous characters, 20,000 generated images, 1,400 curated finals." width="100%">
+
+<br><br>
+
+<img src="assets/elena.webp" alt="Nº 01 Elena, flight attendant: travel and lifestyle." width="19%">&nbsp;<img src="assets/brigitte.webp" alt="Nº 02 Brigitte, Parisian elegance: food and culture." width="19%">&nbsp;<img src="assets/zuri.webp" alt="Nº 03 Zuri, painter: art and studio life." width="19%">&nbsp;<img src="assets/raven.webp" alt="Nº 04 Raven, alt style: music and night city." width="19%">&nbsp;<img src="assets/irina.webp" alt="Nº 05 Irina, executive assistant: career and style." width="19%">
+
+<sub><i>Five faces from the cast, each a still brought to life as a short loop.</i></sub>
+
+<br><br>
+
+<img src="assets/p_rider.webp" alt="The Rider, a 21:9 short-film test: Krea2 stills with custom LoRAs, a Blender animatic, Seedance 2.5, Topaz and DaVinci Resolve." width="100%">
+
+<br><br>
+
+<a href="https://github.com/MixonUP/creative-production-skills"><img src="assets/p_skills.webp" alt="Creative Production Skills: 44 agent skills in 10 craft groups for games, film, characters, sound and AI video, with zero validation errors." width="100%"></a>
+
+<br><br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h_workshop_dark.svg">
+  <img src="assets/h_workshop_light.svg" alt="Number 04. The Workshop. Platforms and tools behind the work." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bench_dark.svg">
+  <img src="assets/bench_light.svg" alt="InfluencerOS: operating system for an AI character studio, more than 8,500 tests. H3 VideoGen: scored video queue, 634 clips generated, 56 hand-picked. Sulphur Video Studio: image-to-video studio with a scene director, automatic QC and a review panel. LoRA Studio: verified dataset upload and checkpoint download. GrokDesk: chat desk with memory and an MCP server for coding agents. OpenFilmFX: film bloom, halation and grain for DaVinci Resolve." width="100%">
+</picture>
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack_dark.svg">
-  <img src="assets/stack_light.svg" alt="Built with Python, FastAPI, PostgreSQL, Next.js, TypeScript, ComfyUI, Krea, LoRA training, Seedance and Higgsfield." width="100%">
+  <img src="assets/stack_light.svg" alt="Built with Unity, Godot, C#, Lua, Python, TypeScript, ComfyUI, LoRA training, Seedance, Blender and DaVinci Resolve." width="100%">
 </picture>
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/closing_dark.svg">
-  <img src="assets/closing_light.svg" alt="Virtual Studio, 2026" width="100%">
+  <img src="assets/closing_light.svg" alt="Mixon, 2026" width="100%">
 </picture>
 
 <sub><i>Every character on this page is fictional, and every one is developed in depth.</i></sub>
