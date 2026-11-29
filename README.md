@@ -30,7 +30,7 @@
 
 <br><br>
 
-<img src="assets/p_aiwaifu.webp" alt="AIWAIFU key art: Karla, a blonde noir AI companion in a black trench coat on a rainy balcony above a crime scene, with a voice-chat interface. The game runs a local 27B language model, speech recognition and voice synthesis on one GPU." width="100%">
+<img src="assets/p_aiwaifu.webp" alt="AIWAIFU key art in 2.5D CGI: Karla, a blonde noir AI companion in a black trench coat on a rainy balcony above a crime scene, with the voice-chat interface (hold V to talk). The game runs a local 27B language model, speech recognition and voice synthesis on one GPU." width="100%">
 
 <br><br><br>
 
@@ -49,7 +49,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h_ai_dark.svg">
-  <img src="assets/h_ai_light.svg" alt="Number 03. Generative AI. Characters, film, agent skills." width="100%">
+  <img src="assets/h_ai_light.svg" alt="Number 03. Generative AI. Characters, film, tools." width="100%">
 </picture>
 
 <img src="assets/p_studio.webp" alt="Virtual Studio: a character pipeline from casting card to trained LoRA, checkpoint duels, 400-scene packs and curated finals. More than 1,000 autonomous characters, 20,000 generated images, 1,400 curated finals." width="100%">
@@ -66,7 +66,7 @@
 
 <br><br>
 
-<a href="https://github.com/MixonUP/creative-production-skills"><img src="assets/p_skills.webp" alt="Creative Production Skills: 44 agent skills in 10 craft groups for games, film, characters, sound and AI video, with zero validation errors." width="100%"></a>
+<a href="https://github.com/MixonUP/creative-production-skills"><img src="assets/p_skills.webp" alt="Creative Production Tools: a toolkit of 44 production tools in 10 craft areas for making games and films with AI: Godot, sound, characters, AI video, editing and finishing." width="100%"></a>
 
 <br><br><br>
 
