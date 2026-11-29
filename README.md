@@ -66,7 +66,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/access_dark.svg">
-  <img src="assets/access_light.svg" alt="Production stack: BytePlus ModelArk. Dreamina Seedance 2.0 and 2.5 and Seedream, with a direct working line to the ModelArk team; endpoint-level Content Filter tuned for mature cinematic scenes, within BytePlus policy." width="100%">
+  <img src="assets/access_light.svg" alt="Production stack. Generators: fluent in every major generator (Seedance, Seedream, MiniMax Hailuo, Kling, Krea, FLUX, GPT Image, Higgsfield, Runware, ElevenLabs). Infrastructure: professional RunPod GPU operations and MiniMax video at scale, from frontier APIs down to small open models on a single GPU. Workflows: multi-stage ComfyUI graphs, LoRA training and checkpoint duels, render queues with automatic QC. Unrestricted: unfiltered pipelines on our own self-hosted models, including 18+ and uncensored production for adult-only projects with fictional adult characters. BytePlus: ModelArk with Dreamina Seedance 2.0 and 2.5 and Seedream, endpoint-level Content Filter within BytePlus policy." width="100%">
 </picture>
 
 <br><br>
