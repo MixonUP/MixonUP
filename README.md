@@ -21,10 +21,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/honors_dark.svg">
-  <img src="assets/honors_light.svg" alt="Recognition: number one Asset Creator on Civitai, a top creator of generative image models; first place in AI tournaments against hundreds of entrants; 10K Telegram followers of the Neural Inn channel following my work." width="100%">
+  <img src="assets/honors_light.svg" alt="Recognition: number one Asset Creator on Civitai, a top creator of generative image models; first place in AI tournaments against hundreds of entrants; nearly 10K followers of the Mixon author channel on Telegram." width="100%">
 </picture>
 
-<sub><a href="https://civitai.com/user/Mixon">Civitai</a> &nbsp;·&nbsp; <a href="https://t.me/nnw_ai">Telegram · Neural Inn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Mixonx">Hugging Face</a></sub>
+<sub><a href="https://civitai.com/user/Mixon">Civitai</a> &nbsp;·&nbsp; <a href="https://t.me/nnw_ai">Telegram · Mixon author channel</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Mixonx">Hugging Face</a></sub>
 
 <br><br>
 
