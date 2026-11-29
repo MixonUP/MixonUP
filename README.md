@@ -33,7 +33,7 @@
   <img src="assets/h_games_light.svg" alt="Number 01. Games. Worlds you can play." width="100%">
 </picture>
 
-<a href="https://github.com/MixonUP/world-genesis"><img src="assets/p_world.webp" alt="World Genesis, a Unity god-sandbox: four peoples farm, build, trade by sea, crown rulers and go to war. 28,473 lines of C#, 466 automated tests, 13 animal species." width="100%"></a>
+<a href="https://github.com/MixonUP/world-genesis"><img src="assets/p_world.webp" alt="World Genesis, a Unity god-sandbox where the whole world is generated procedurally: ten races build towns, farm, trade by sea, crown rulers and go to war, with up to 10,000 living characters. About 30,000 lines of C#." width="100%"></a>
 
 <br><br>
 
