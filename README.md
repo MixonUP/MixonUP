@@ -62,7 +62,7 @@
 
 <br><br>
 
-<img src="assets/p_rider.webp" alt="The Rider, a 21:9 short-film test: Krea2 stills with custom LoRAs, a Blender animatic, Seedance 2.5, Topaz and DaVinci Resolve." width="100%">
+<img src="assets/p_rider.webp" alt="AI Films: short films made with AI end to end, from script and Blender animatic to Seedance shots, Topaz upscale and a DaVinci Resolve grade. 8 film projects, 444 rendered clips. Still: a winged skeletal rider in the snow." width="100%">
 
 <br><br>
 
