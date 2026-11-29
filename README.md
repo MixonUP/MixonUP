@@ -37,7 +37,7 @@
 
 <br><br>
 
-<img src="assets/p_aiwaifu.webp" alt="AIWAIFU key art in 2.5D CGI: Karla, a blonde noir AI companion in a black trench coat on a rainy balcony above a crime scene, with the voice-chat interface (hold V to talk). The game runs a local 27B language model, speech recognition and voice synthesis on one GPU." width="100%">
+<img src="assets/p_aiwaifu.webp" alt="AIWAIFU, a multimodal AI-companion game built in Unity: dozens of characters, each with their own temperament, soul and long-term memory, who talk, listen and move through the world with the player; 18+ mode supported. Key art: Karla on a rainy balcony above a neon city, with an in-world interface: a floating line of dialogue, a memory note, an interaction prompt and a voice ring." width="100%">
 
 <br><br><br>
 
