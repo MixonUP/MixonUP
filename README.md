@@ -19,6 +19,13 @@
   <img src="assets/stats_light.svg" alt="More than 1,000 autonomous AI characters. More than 1,000,000 images generated since 2022. More than 10,000 AI videos generated. More than 50 AI projects, including dozens of commercial ones. More than 100 film projects of every scale. More than 100,000 lines of code across projects." width="100%">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/honors_dark.svg">
+  <img src="assets/honors_light.svg" alt="Recognition: number one Asset Creator on Civitai, a top creator of generative image models; first place in AI tournaments against hundreds of entrants; 10K Telegram followers of the Neural Inn channel following my work." width="100%">
+</picture>
+
+<sub><a href="https://civitai.com/user/Mixon">Civitai</a> &nbsp;·&nbsp; <a href="https://t.me/nnw_ai">Telegram · Neural Inn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/Mixonx">Hugging Face</a></sub>
+
 <br><br>
 
 <picture>
