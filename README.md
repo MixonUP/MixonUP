@@ -37,7 +37,7 @@
 
 <br><br>
 
-<img src="assets/p_aiwaifu.webp" alt="AIWAIFU, a multimodal AI-companion game built in Unity: dozens of characters, each with their own temperament, soul and long-term memory, who talk, listen and move through the world with the player; 18+ mode supported. Key art: Karla on a rainy balcony above a neon city, with an in-world interface: a floating line of dialogue, a memory note, an interaction prompt and a voice ring." width="100%">
+<img src="assets/p_aiwaifu.webp" alt="AIWAIFU, a multimodal AI-companion game built in Unity: dozens of characters, each with their own temperament, soul and long-term memory, who talk, listen and move through the world with the player; 18+ mode supported. Key art: Karla by a fireplace in a snowy cabin, inviting the player to a game of chess, with an in-world interface: a floating line of dialogue, a memory note, an interaction prompt on the board, an affection meter and a voice ring." width="100%">
 
 <br><br><br>
 
